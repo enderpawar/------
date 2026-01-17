@@ -1,0 +1,61 @@
+### Todo 생성
+POST http://localhost:8080/api/todos
+Content-Type: application/json
+
+{
+  "title": "Spring Boot 공부하기",
+  "description": "REST API 만들기 연습"
+}
+
+###
+
+### 전체 Todo 조회
+GET http://localhost:8080/api/todos
+
+###
+
+### 특정 Todo 조회
+GET http://localhost:8080/api/todos/1
+
+###
+
+### 완료된 Todo만 조회
+GET http://localhost:8080/api/todos/status?completed=true
+
+###
+
+### 미완료 Todo만 조회
+GET http://localhost:8080/api/todos/status?completed=false
+
+###
+
+### 제목으로 검색
+GET http://localhost:8080/api/todos/search?keyword=공부
+
+###
+
+### Todo 수정
+PUT http://localhost:8080/api/todos/1
+Content-Type: application/json
+
+{
+  "title": "수정된 제목",
+  "description": "수정된 설명"
+}
+
+###
+
+### Todo 완료 상태 토글
+PATCH http://localhost:8080/api/todos/1/toggle
+
+###
+
+### Todo 삭제
+DELETE http://localhost:8080/api/todos/1
+
+###
+
+### 모든 Todo 삭제
+DELETE http://localhost:8080/api/todos
+
+###
